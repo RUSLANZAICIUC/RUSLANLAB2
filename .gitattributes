@@ -61,13 +61,15 @@
 *.spriteatlasv2         unity-yaml
 *.terrainlayer          unity-yaml
 *.unity                 unity-yaml
+*.wlt                   unity-yaml linguist-detectable=false linguist-generated
 
 # "physic" for 3D but "physics" for 2D
 *.physicMaterial        unity-yaml
 *.physicsMaterial2D     unity-yaml
 
-# Exclude from GitHub stats and diffs: third-party plugins, packages lock file
+# Exclude from GitHub stats and diffs: third-party plugins, packages lock file, template tutorial files
 Assets/Plugins/**           linguist-generated
+Assets/TutorialInfo/**      linguist-generated linguist-detectable=false
 Packages/packages-lock.json linguist-generated
 
 # Unity LFS
